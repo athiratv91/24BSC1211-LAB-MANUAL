@@ -21,3 +21,14 @@ Introduce the scientific Python libraries `NumPy`, `SymPy`, and `Matplotlib` as 
 1. **NumPy:** Create 1D array `[1, 2, 3, 4, 5]` and 2D array `[[1, 2, 3], [4, 5, 6]]`; evaluate element-wise operations on `a = [1, 2, 3]` and `b = [4, 5, 6]`; compute $\sin([0, \pi/2, \pi])$, $e^a$, and $\sqrt{a}$; reshape `np.arange(6)` to `(2,3)`; slice and aggregate arrays; and broadcast a 1D array across a 2D array.
 2. **SymPy:** Simplify and expand $x^2 + 2x + 1 = (x+1)^2$; solve $x^2 - 4 = 0$; differentiate and integrate $f(x) = \sin(x)e^x$; evaluate $\lim_{x \to 0} \frac{\sin x}{x}$; and compute the Maclaurin series of $e^x$ up to $O(x^6)$.
 3. **Matplotlib:** Plot line and scatter data $x = [1, 2, 3, 4, 5], y = [2, 3, 5, 7, 11]$, categorical bar charts, and normal distribution histograms.
+### Python Code
+<img width="647" height="405" alt="image" src="https://github.com/user-attachments/assets/94a7838e-ecfe-4703-8093-b00eb8d27f0b" />
+<img width="760" height="311" alt="image" src="https://github.com/user-attachments/assets/ccf4ccf5-9b38-419e-80f1-5fa9175b4fd2" />
+<img width="678" height="348" alt="image" src="https://github.com/user-attachments/assets/360656ff-5cdd-48c9-8d3e-7df6565ac786" />
+
+### Result and Discussion
+Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact symbolic differentiation, integration, limits, and series expansions in `SymPy`, and scientific plotting in `Matplotlib`.
+
+---
+Link to the 
+
